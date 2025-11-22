@@ -135,8 +135,8 @@
                 "text": "Frontend \nApp"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -233,12 +233,60 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "a075df1e-9c1a-4ced-8a16-a48ee57f519a",
+                  "title": "XSS",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Злоумышленник может внедрить вредоносный код через поля ввода",
+                  "mitigation": "Санитизация и экранирование вывода данных",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 23,
+                  "score": "10"
+                },
+                {
+                  "id": "5fe6945a-cce0-4b55-9ebd-19023abdea20",
+                  "title": "Утечка конфиденциальных данных",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Хранение конф. данных в клиентском коде",
+                  "mitigation": "Не хранить секреты, конф. данные в клиентском коде",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 26,
+                  "score": "10"
+                },
+                {
+                  "id": "fb2018b7-1136-43da-a5e6-c08dfa2e4aca",
+                  "title": "Неконтролируемая нагрузка",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "DDoS при отсутствии средств защиты или rate-limit",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 30,
+                  "score": "10"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 2,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -357,7 +405,29 @@
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "5ed4987d-db8f-4b03-b60f-0958fd0fcef2",
+                  "title": "Уязвимости в зависимостях",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Spoofing",
+                  "description": "Злоумышленник может найти публично известную уязвимость и использовать для выполнения произвольного кода",
+                  "mitigation": "Сканеры зависимостей",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 25,
+                  "score": "10"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             },
             "zIndex": 1
           },
@@ -375,8 +445,8 @@
                 "text": "Discord"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -473,9 +543,27 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "1c1e3d69-2823-45ba-be65-c7d10f94e7bc",
+                  "title": "Компрометация токенов",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Обнаруженные токен можно использовать его для рассылки спама или фишинговых сообщений",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 28,
+                  "score": "8"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
             }
           },
           {
@@ -492,8 +580,8 @@
                 "text": "Telegram"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -589,9 +677,27 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "providesAuthentication": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "7d9799a0-1421-430c-a73a-df5b8a34cd03",
+                  "title": "Компрометация токенов",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Обнаруженные токен можно использовать его для рассылки спама или фишинговых сообщений",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 27,
+                  "score": "8"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
             },
             "zIndex": 3
           },
@@ -609,8 +715,8 @@
                 "text": "Backend\nApp"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -706,12 +812,34 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "79dbda9c-8459-4a5a-8346-802aa3005291",
+                  "title": "Отказ в обслуживании",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "Отказ в обслуживании backend app",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 15,
+                  "score": "10"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             },
             "zIndex": 4
           },
@@ -729,8 +857,8 @@
                 "text": "Auth Server"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -826,12 +954,47 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "cb5f6134-50f6-45a2-80ba-37227296a037",
+                  "title": "Отказ в обслуживании",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "Откат в обслуживании сервиса авторизации",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 13,
+                  "score": "10"
+                },
+                {
+                  "id": "8702563b-f1c8-4676-87a5-d9ecd9651b4f",
+                  "title": "Компрометация токенов",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Spoofing",
+                  "description": "Злоумышленник может перехватить токен и осуществлять запросы",
+                  "mitigation": "Установить короткий срок жизни токена",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 19,
+                  "score": "10"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 1,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             },
             "zIndex": 5
           },
@@ -849,8 +1012,8 @@
                 "text": "REST API"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -946,12 +1109,73 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "9564a570-77af-4007-b735-ed57c52f2e91",
+                  "title": "Откат в обслуживании",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "Отказ в обслуживании API",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 16,
+                  "score": "10"
+                },
+                {
+                  "id": "d619b439-fdaf-499e-a615-1f68bca99726",
+                  "title": "Недостаточная авторизация",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "IDOR",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 20,
+                  "score": "10"
+                },
+                {
+                  "id": "25ce432a-1b98-48c0-ba91-43b32c8dd815",
+                  "title": "SQL инъекции",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Изменение логики запроса",
+                  "mitigation": "Валидация входных данных на предмет нарушения контракта запроса",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 21,
+                  "score": "10"
+                },
+                {
+                  "id": "7a3bb0d7-8ede-4bf3-8bf7-25d6deca11e3",
+                  "title": "Неконтролируемая нагрузка",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "Проведение DDoS при отсутствии rate-limit",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 29,
+                  "score": "10"
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 2,
+                "denialOfService": 2,
+                "elevationOfPrivilege": 0
+              }
             },
             "zIndex": 6
           },
@@ -969,11 +1193,13 @@
                 "text": "S3 busket"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1070,13 +1296,85 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "e84e99d0-12f7-49e0-bb06-d172810c212a",
+                  "title": "Утечка данных",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Незашифрованные данные",
+                  "mitigation": "Шифрование данных",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 8,
+                  "score": "10"
+                },
+                {
+                  "id": "2e39e9ef-e7e1-41d4-a73c-845f0ff9916c",
+                  "title": "Отсутствие резервных копий",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "Злоумышленник при успешном несанкционированном доступе может зашифровать данные, хранящиеся БД",
+                  "mitigation": "Шифрование данных",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 9,
+                  "score": "10"
+                },
+                {
+                  "id": "98309d39-22b5-4aa5-b111-6dc19d64483c",
+                  "title": "Несанкционированный доступ к БД",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Злоумышленник может осуществить несанкционированный доступ к БД",
+                  "mitigation": "Регулярный аудит конфигураций бакетов\nОграничить попытки входа\nПрименить политику с наименьшими привилегиями",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 10,
+                  "score": "10"
+                },
+                {
+                  "id": "6d3e8c42-4443-43db-a4c4-f7997d869b17",
+                  "title": "New STRIDE threat",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "Provide a description for this threat",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": true,
+                  "number": 11,
+                  "score": ""
+                },
+                {
+                  "id": "8059c0d1-dcef-4717-a070-df1a2abae34a",
+                  "title": "Отказ в обслуживании",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "Отказ в обслуживании",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 12,
+                  "score": "10"
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 3,
+                "denialOfService": 2
+              }
             }
           },
           {
@@ -1093,11 +1391,13 @@
                 "text": "PostgreSQL"
               },
               "topLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1193,13 +1493,72 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isALog": false,
               "isEncrypted": false,
               "isSigned": false,
               "storesCredentials": false,
               "storesInventory": false,
-              "threats": []
+              "threats": [
+                {
+                  "id": "3eefab5a-b8f7-48dd-9d8a-46d4499f7e5d",
+                  "title": "Отказ в обслуживании",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "Потеря доступности БД",
+                  "mitigation": "",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": "10"
+                },
+                {
+                  "id": "70935122-6138-4256-a7be-d148441782b9",
+                  "title": "Несанкционированный доступ к БД",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Злоумышленник может осуществить несанкционированный доступ к БД",
+                  "mitigation": "Ограничить попытки входа\nПрименить политику с наименьшими привилегиями",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": "10"
+                },
+                {
+                  "id": "3a3c48d2-848f-4314-b510-0eb386ba3f20",
+                  "title": "Утечка данных",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Information disclosure",
+                  "description": "Незашифрованные данные",
+                  "mitigation": "Шифрование данных при хранении",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 6,
+                  "score": "10"
+                },
+                {
+                  "id": "de8a4c18-d411-499c-b128-f1273eb3a98e",
+                  "title": "Отсутствие резервных копий",
+                  "status": "Mitigated",
+                  "severity": "Critical",
+                  "type": "Denial of service",
+                  "description": "Злоумышленник может зашифровать БД без возможности восстановления",
+                  "mitigation": "Применение политики резервного копирования\nРегулярное тестирование резервных копий на восстановление и консистентность",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 7,
+                  "score": "10"
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 3,
+                "denialOfService": 2
+              }
             },
             "zIndex": 8
           },
@@ -1570,7 +1929,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -1583,7 +1942,7 @@
               "threats": []
             },
             "labels": [
-              "Data Flow"
+              ""
             ],
             "id": "21628769-29ea-457f-bd9e-700ff4d378c2",
             "source": {
@@ -1601,6 +1960,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "VK2",
-    "threatTop": 0
+    "threatTop": 30
   }
 }
